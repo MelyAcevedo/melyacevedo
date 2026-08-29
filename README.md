@@ -4,6 +4,7 @@ Analista Programador · Backend PHP · Bases de datos · Automatización con IA
 Stack
 
 Lenguajes: PHP · JavaScript Bases de datos: SQL Server · MySQL Integraciones: API REST Control de versiones: Git (Bitbucket) IA aplicada a desarrollo: Claude — generación y mantención de procedimientos almacenados, apoyo en programación
+
 Cual es mi experiencia
 
 - Desarrollo web y de sistemas, además de mantención, corrección de bugs y nuevos módulos en PHP
